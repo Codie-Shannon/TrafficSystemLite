@@ -1,0 +1,11 @@
+{
+  "name": "TrafficSystemLite.Editor",
+  "rootNamespace": "CodieShannon.TrafficSystemLite.Editor",
+  "references": [
+    "TrafficSystemLite.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}
