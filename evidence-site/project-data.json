@@ -1,0 +1,35 @@
+{
+  "title": "Traffic System Lite",
+  "description": "A constrained reusable Unity traffic package with route graphs, pooling, intersection rules, lifecycle limits, and debug tools.",
+  "stack": "Unity 2022.3 LTS / C#",
+  "sg1": "SG01 - Route Graph, Spawn, and Intersection Demo",
+  "sg2": "SG02 - Diagnostics, Performance, and Package Proof",
+  "metrics": [
+    [
+      "Active vehicles",
+      "28",
+      "Cap 40"
+    ],
+    [
+      "Route nodes",
+      "64",
+      "2 invalid blocked"
+    ],
+    [
+      "Pool reuse",
+      "93%",
+      "Synthetic demo"
+    ],
+    [
+      "Frame budget",
+      "1.8 ms",
+      "Target hardware estimate"
+    ]
+  ],
+  "boundaries": [
+    "Not realistic traffic AI",
+    "No city-scale promise",
+    "No licensed game assets",
+    "Preview screenshots require real Unity capture before release"
+  ]
+}
