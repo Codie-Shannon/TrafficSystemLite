@@ -1,0 +1,5 @@
+"Vehicle","Route","State","Speed","Lifecycle"
+"Traffic-018","Town loop","Following","34 km/h","Active"
+"Traffic-021","Depot route","Yielding","0 km/h","Active"
+"Traffic-024","Highway east","Cruising","58 km/h","Active"
+"Traffic-031","Town loop","Stuck","0 km/h","Recover"

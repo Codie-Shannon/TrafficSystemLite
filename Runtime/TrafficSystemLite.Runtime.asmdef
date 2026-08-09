@@ -1,0 +1,6 @@
+{
+  "name": "TrafficSystemLite.Runtime",
+  "rootNamespace": "CodieShannon.TrafficSystemLite",
+  "references": [],
+  "autoReferenced": true
+}

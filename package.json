@@ -1,0 +1,17 @@
+{
+  "name": "com.codieshannon.traffic-system-lite",
+  "version": "0.1.0",
+  "displayName": "Traffic System Lite",
+  "description": "A constrained reusable Unity traffic package with route graphs, pooling, intersection rules, lifecycle limits, and debug tools.",
+  "unity": "2022.3",
+  "author": {
+    "name": "Codie Shannon"
+  },
+  "samples": [
+    {
+      "displayName": "Generated Demo Guidance",
+      "description": "Instructions for creating a clean demo scene.",
+      "path": "Samples~/Demo"
+    }
+  ]
+}

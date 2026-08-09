@@ -1,0 +1,30 @@
+[
+  {
+    "Vehicle": "Traffic-018",
+    "Route": "Town loop",
+    "State": "Following",
+    "Speed": "34 km/h",
+    "Lifecycle": "Active"
+  },
+  {
+    "Vehicle": "Traffic-021",
+    "Route": "Depot route",
+    "State": "Yielding",
+    "Speed": "0 km/h",
+    "Lifecycle": "Active"
+  },
+  {
+    "Vehicle": "Traffic-024",
+    "Route": "Highway east",
+    "State": "Cruising",
+    "Speed": "58 km/h",
+    "Lifecycle": "Active"
+  },
+  {
+    "Vehicle": "Traffic-031",
+    "Route": "Town loop",
+    "State": "Stuck",
+    "Speed": "0 km/h",
+    "Lifecycle": "Recover"
+  }
+]
