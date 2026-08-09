@@ -1,0 +1,307 @@
+{
+  "project": "Traffic System Lite",
+  "version": "0.1.0",
+  "generatedAt": "2026-08-09",
+  "files": [
+    {
+      "path": ".github/workflows/validate.yml",
+      "sha256": "c2cf4c73c8b57f3f60a2c4eff9de3c225186424ac6f30c520a0a77c0c72e6490",
+      "bytes": 653
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "1c4e3988178183ab947d4c39ca68d8a6aeecf2022f491bb43c9f9f670f22a1df",
+      "bytes": 155
+    },
+    {
+      "path": "BUILD_STATUS.md",
+      "sha256": "ede4d89442b71938926f93f19af7c2c34d9c6a7062239b09b55657c1b29316ea",
+      "bytes": 880
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "05418b6b36568c4f3a5e408c0eb77165a83695d614341b4b4eb8e638bfb05cf2",
+      "bytes": 491
+    },
+    {
+      "path": "Editor/Editor.cs",
+      "sha256": "bdc17be9d5c02c2beed0ca3658c050c2efbe3a014002485e4b78ed062f968a06",
+      "bytes": 531
+    },
+    {
+      "path": "Editor/TrafficSystemLite.Editor.asmdef",
+      "sha256": "3bd15400c8b5cd8f929bf302ee10fcfc2e177c5a7682b395926b69c0e1c778d5",
+      "bytes": 224
+    },
+    {
+      "path": "GITHUB_METADATA.md",
+      "sha256": "e668f73737bb1d422bed2f1295c6f2dbe5809cc6a1aa7fef95eb101530969516",
+      "bytes": 324
+    },
+    {
+      "path": "Install-TrafficSystemLite.ps1",
+      "sha256": "153e5b70b958f923646816c72518e98b0ae9493b62b63b79dc8cb6fa7a056a3b",
+      "bytes": 934
+    },
+    {
+      "path": "ProjectSettings/ProjectVersion.txt",
+      "sha256": "a3662eb15498848fc05322abd77b7348790ad077ae04960b00f76167dacf3667",
+      "bytes": 98
+    },
+    {
+      "path": "README.md",
+      "sha256": "51425fcc2648040f0f04f4cc1ff9b82f83d1dbde88bba6bdbb93b572383c29f3",
+      "bytes": 3156
+    },
+    {
+      "path": "RIGHTS_AND_LICENSING.md",
+      "sha256": "04f0d0f3f373c1d66383c5b8d15613c18a3585b02456ee899d578c3f2bba4ed0",
+      "bytes": 609
+    },
+    {
+      "path": "Runtime/Runtime.cs",
+      "sha256": "3d7b4488d2481f13fc0cdff80b6a151223a3139dbbe7938b5563e597b57bb413",
+      "bytes": 1813
+    },
+    {
+      "path": "Runtime/TrafficSystemLite.Runtime.asmdef",
+      "sha256": "2ff58969b2bea4f1da84acea209f6ee8b74f4c52a075825fd029b1b7506028f8",
+      "bytes": 141
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "6731826f9f6630ab141629653e942d70f6c5a7b6920c60a5c63113491a4181a4",
+      "bytes": 518
+    },
+    {
+      "path": "Samples~/Demo/README.md",
+      "sha256": "346e8cf18c16beb069977f766cdd411c512ead3fa461c504da5bc571d8eaa833",
+      "bytes": 404
+    },
+    {
+      "path": "Tests/Runtime/RuntimeTests.cs",
+      "sha256": "b30c9f61393c5f1dc4fdb102728915d3dcba1e4bf8061fd6357d927bba10347e",
+      "bytes": 432
+    },
+    {
+      "path": "Tests/Runtime/TrafficSystemLite.Tests.asmdef",
+      "sha256": "e051b3ef5429891a533f8ae3c0eef7bf2e94474848ab9886b2223d7041b693f5",
+      "bytes": 194
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "sha256": "edd70cc6ea40c2fdaadee66b609a7d150022a26f3ef5a3f17979810f1ca4028c",
+      "bytes": 1150
+    },
+    {
+      "path": "docs/CASE_STUDY.md",
+      "sha256": "9a1eb794c543151dbb42abbe77c675395db68ae6e1e9edbc129baca6b7f93f95",
+      "bytes": 1568
+    },
+    {
+      "path": "docs/CURRENT_BUCKET.md",
+      "sha256": "5ce414cba702af11b7c02b357ad45473d1ac765d55840f48d69bf66ce63dfa79",
+      "bytes": 967
+    },
+    {
+      "path": "docs/DEFINITION_OF_DONE.md",
+      "sha256": "bd99f6812f4015c2b685c552335b9867ade596d5b1efddd636571fc9f55021e4",
+      "bytes": 791
+    },
+    {
+      "path": "docs/EVIDENCE_PLAN.md",
+      "sha256": "8b15a06daaf71804372cceeb0c2bcc2026b7fc1ff931f7fba2583afbb5e97213",
+      "bytes": 920
+    },
+    {
+      "path": "docs/LIMITATIONS.md",
+      "sha256": "6fecd58bf387cd5fea40aefa15487c46d496a55ab01eb016bb3c7025ca19fa29",
+      "bytes": 804
+    },
+    {
+      "path": "docs/MASTER.md",
+      "sha256": "d28ff814b434745d6fd4197ddb35f00053ad857da120b1ca12a25fb99e56b35b",
+      "bytes": 1650
+    },
+    {
+      "path": "docs/REPO_RULES.md",
+      "sha256": "af50eb837d23e7a317cac8b5bfc1049d9c395f43aa716893ddfb676c3eb9dd6a",
+      "bytes": 695
+    },
+    {
+      "path": "docs/REPRODUCTION.md",
+      "sha256": "62883d3e676dbb960161f5cc18107ad6027ff05d01a2f7af8650c1125a8c6c0b",
+      "bytes": 630
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "sha256": "bbdd5b6152c15ec0ce003716ceaf79f258336b1f6a7387f66a1094761541fe81",
+      "bytes": 1022
+    },
+    {
+      "path": "docs/evidence/architecture.svg",
+      "sha256": "767faba298cf1790ddf2b7f0d4bd5dd204f53dd28cbcfbaf31004fd77cf84adb",
+      "bytes": 1749
+    },
+    {
+      "path": "docs/evidence/contact-sheet.png",
+      "sha256": "231d7bbcbc0b5782823c2c395d868ed373c6894912b418e049db785a71cf2990",
+      "bytes": 394340
+    },
+    {
+      "path": "docs/evidence/generation-validation.json",
+      "sha256": "5b1d141ba269d4d428a985a484d996b471bff677adc98e0f4c42d5de623e779b",
+      "bytes": 1522
+    },
+    {
+      "path": "docs/evidence/generation-validation.txt",
+      "sha256": "971feba118490e3900225ed75899096af4941b13aad0649ac447c78d11bf97df",
+      "bytes": 166
+    },
+    {
+      "path": "docs/evidence/sample-report.md",
+      "sha256": "84028ba03508fe5a79f7f45a30c626a93c1b465b693d1a904e8537ea2bed9609",
+      "bytes": 1027
+    },
+    {
+      "path": "docs/project-state.json",
+      "sha256": "c2eb5b5539c8d1b1187b2fb7101811c447d39ac1622d405c4f7ba32e938c5c07",
+      "bytes": 702
+    },
+    {
+      "path": "docs/release-notes/v0.1.0.md",
+      "sha256": "6310f2c30efe4eebe6e9b5abe2a19825f03b6311e7f2daf44ab804dc2adac4e0",
+      "bytes": 511
+    },
+    {
+      "path": "docs/screenshot-groups/screenshot-group-01-route-graph-spawn-and-intersection-demo/01-desktop-overview.png",
+      "sha256": "d6a869d30bcb471bb9610446f0565bd4779b193d2e0aedae2a2a3963ec486fa8",
+      "bytes": 350278
+    },
+    {
+      "path": "docs/screenshot-groups/screenshot-group-01-route-graph-spawn-and-intersection-demo/02-desktop-workflow.png",
+      "sha256": "f59888b95c165e936db7dfa00652e2a8ad5fb448961a1fba99b82a65f26f4c32",
+      "bytes": 299983
+    },
+    {
+      "path": "docs/screenshot-groups/screenshot-group-01-route-graph-spawn-and-intersection-demo/03-desktop-review.png",
+      "sha256": "2a964c006ed79a5f795e2a6bafae545aa9fe0b6daaaadd6774b571e321b3e1e9",
+      "bytes": 292479
+    },
+    {
+      "path": "docs/screenshot-groups/screenshot-group-01-route-graph-spawn-and-intersection-demo/04-mobile-workflow.png",
+      "sha256": "89739388676a3ef6fb6fb0fa799333affdbf076a3b51e2c71f2c82f5db6232a5",
+      "bytes": 151418
+    },
+    {
+      "path": "docs/screenshot-groups/screenshot-group-01-route-graph-spawn-and-intersection-demo/README.md",
+      "sha256": "4ca87c9fde789415c5a735c5e383cdfb3c8b32771405fb3ae09a76eabcaf5ada",
+      "bytes": 833
+    },
+    {
+      "path": "docs/screenshot-groups/screenshot-group-02-diagnostics-performance-and-package-proof/01-desktop-assurance.png",
+      "sha256": "90d29c53c8cdd8b2061649246290c64f63f811a9b97e85c8cce6d3afee5b5c66",
+      "bytes": 303984
+    },
+    {
+      "path": "docs/screenshot-groups/screenshot-group-02-diagnostics-performance-and-package-proof/02-desktop-reporting.png",
+      "sha256": "9070af4b97e076bf9f7edda4b5a9073217195eecd12b89a337454227aca6ff2a",
+      "bytes": 294196
+    },
+    {
+      "path": "docs/screenshot-groups/screenshot-group-02-diagnostics-performance-and-package-proof/03-desktop-boundaries.png",
+      "sha256": "eb801f92bc765a42b8d351e4b6a7ae5688785a442ecd3efd8d6951f2dd29f1e5",
+      "bytes": 292147
+    },
+    {
+      "path": "docs/screenshot-groups/screenshot-group-02-diagnostics-performance-and-package-proof/04-mobile-assurance.png",
+      "sha256": "f22d8f16dd8ce6d93936a7b52350d9d4daa66a2583a1e24591fa1e6535e38382",
+      "bytes": 155964
+    },
+    {
+      "path": "docs/screenshot-groups/screenshot-group-02-diagnostics-performance-and-package-proof/README.md",
+      "sha256": "23228f262f03ae6763c229a575817868b50204e0ee87cc1d4696ba03380d4ac3",
+      "bytes": 828
+    },
+    {
+      "path": "evidence-site/assurance.html",
+      "sha256": "2f752d5b13e89fe9acd9d15a13600dfca015a5d6271aec508411826dfcb16aa1",
+      "bytes": 3422
+    },
+    {
+      "path": "evidence-site/boundaries.html",
+      "sha256": "ffcb9c0f6e51f792e91fad0abd186f6122551a771841d672926a955dddcbc41f",
+      "bytes": 2887
+    },
+    {
+      "path": "evidence-site/index.html",
+      "sha256": "622cbbfb6dabfd87b56cc29aac34805a6756e3ee15dba83ad5ec7fe2c1e7a831",
+      "bytes": 59
+    },
+    {
+      "path": "evidence-site/overview.html",
+      "sha256": "f459e1e733c98ffc07296b72d303d62a2ee70b065af0cf862e37bff30d520251",
+      "bytes": 3991
+    },
+    {
+      "path": "evidence-site/project-data.json",
+      "sha256": "7b826adf800930f23d1907869e8ed5a8ad9c4035cb587dff05f50ebda9b4c3f9",
+      "bytes": 837
+    },
+    {
+      "path": "evidence-site/reporting.html",
+      "sha256": "db7c15232e9dd0459300b07c383f95d6fe16ef5c29d3700c2a4978fa4705b412",
+      "bytes": 3390
+    },
+    {
+      "path": "evidence-site/review.html",
+      "sha256": "af9856bcb70647476b99cd2713d24712518b11b0ebdb4b4523fea57ba8c93354",
+      "bytes": 3647
+    },
+    {
+      "path": "evidence-site/styles.css",
+      "sha256": "3f6a5b78a598b06dfb76bd8229224cc9264d6c203220a1b6319b0f23e2381f74",
+      "bytes": 18905
+    },
+    {
+      "path": "evidence-site/workflow.html",
+      "sha256": "e37e2e260042f4de7e2f5ff74ad9a29c02596e650dcb27037206e845de946078",
+      "bytes": 3610
+    },
+    {
+      "path": "package.json",
+      "sha256": "415779640a3ca9df0a30e7fecd1218cb61818bab8adbbc69c86fa40b727180b0",
+      "bytes": 511
+    },
+    {
+      "path": "sample-data/demo-records.csv",
+      "sha256": "5f8ce003cee767b4a787d8eddcd94a4498533860a2a3903f6ce535adffc4caa9",
+      "bytes": 272
+    },
+    {
+      "path": "sample-data/demo-records.json",
+      "sha256": "931f44dffef2ff31ec502ce74c77aa6a724fce1f3228031d28339c45f115284b",
+      "bytes": 565
+    },
+    {
+      "path": "tools/capture-evidence.ps1",
+      "sha256": "f626bfd4f65b627f139b2d5ba8a27931ea3a3ab02c3d3ec5f770ab4bfedae7b3",
+      "bytes": 2112
+    },
+    {
+      "path": "tools/run-demo.ps1",
+      "sha256": "09546640b68720da53b2edb88c4375912e84095868d8858a0472eb260ad3e8f4",
+      "bytes": 489
+    },
+    {
+      "path": "tools/verify-release.ps1",
+      "sha256": "3fe319576800f5164984bb443e6153d390aeb961a4297f3e45524cf80b29a2c3",
+      "bytes": 704
+    },
+    {
+      "path": "tools/verify_release.py",
+      "sha256": "ee92ffd61a2f8c4379588a481e5cadc10df5344c6ef0ad6acdb798ecf0b1f262",
+      "bytes": 7616
+    }
+  ]
+}

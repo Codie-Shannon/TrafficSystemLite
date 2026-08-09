@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "project": "Traffic System Lite",
+  "repoName": "TrafficSystemLite",
+  "version": "0.1.0",
+  "status": "generated-review-baseline",
+  "tier": "Core",
+  "category": "Unity tooling",
+  "stack": "Unity 2022.3 LTS / C#",
+  "stackKind": "unity",
+  "officialScreenshotGroups": 2,
+  "officialScreenshots": 8,
+  "data": "synthetic",
+  "dataBoundary": "The demo uses generated roads and vehicle placeholders. No Tokyo Nights maps, vehicles, or licensed assets are included.",
+  "nativeReviewRequired": true,
+  "publicReleaseApproved": false,
+  "screenshotGroups": [
+    "SG01 - Route Graph, Spawn, and Intersection Demo",
+    "SG02 - Diagnostics, Performance, and Package Proof"
+  ]
+}

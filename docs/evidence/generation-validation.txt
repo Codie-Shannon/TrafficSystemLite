@@ -1,0 +1,6 @@
+Traffic System Lite repository verification passed.
+Screenshot groups: 2
+Screenshots:       8
+Stack kind:        unity
+Native checks:     0
+Public boundary:   passed
