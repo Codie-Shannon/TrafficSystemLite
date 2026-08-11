@@ -1,8 +1,14 @@
 # Traffic System Lite Demo Guidance
 
-1. Create a clean Unity 2022.3 LTS project.
-2. Install this package from disk.
-3. Use generated primitives and original placeholder assets only.
-4. Exercise the package workflow described in `docs/EVIDENCE_PLAN.md`.
-5. Capture real Scene, Game, Inspector, validation, and Package Manager evidence.
-6. Do not import Tokyo Nights content into the public package proof.
+This package uses synthetic road geometry and placeholder traffic objects only.
+
+Suggested demo:
+
+1. Create a short route graph with several `RouteNode` components.
+2. Link nodes through the `Next` collection.
+3. Assign an `IntersectionGate` to a node where reservation is required.
+4. Configure `TrafficAgent` instances at conservative speeds.
+5. Use `TrafficLifecycleSettings` for spawn/despawn distances and active-agent limits.
+6. Review route gizmos and runtime occupancy before scaling the demo.
+
+The package is intentionally constrained. It does not redistribute game maps, licensed vehicles, or third-party driving-controller code.

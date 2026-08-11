@@ -1,16 +1,24 @@
 {
   "name": "com.codieshannon.traffic-system-lite",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "displayName": "Traffic System Lite",
-  "description": "A constrained reusable Unity traffic package with route graphs, pooling, intersection rules, lifecycle limits, and debug tools.",
+  "description": "A constrained reusable Unity traffic package with route graphs, pooled lifecycle rules, intersection reservations, player-aware despawn, diagnostics, and debug tools.",
   "unity": "2022.3",
   "author": {
     "name": "Codie Shannon"
   },
+  "keywords": [
+    "traffic",
+    "route",
+    "pooling",
+    "intersection",
+    "simulation",
+    "unity"
+  ],
   "samples": [
     {
-      "displayName": "Generated Demo Guidance",
-      "description": "Instructions for creating a clean demo scene.",
+      "displayName": "Demo Guidance",
+      "description": "Synthetic road and vehicle-placeholder guidance without third-party map or vehicle assets.",
       "path": "Samples~/Demo"
     }
   ]
