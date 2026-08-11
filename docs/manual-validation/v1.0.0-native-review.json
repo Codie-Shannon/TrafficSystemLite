@@ -1,0 +1,50 @@
+{
+    "schemaVersion":  1,
+    "project":  "Traffic System Lite",
+    "version":  "1.0.0",
+    "approved":  true,
+    "reviewMode":  "automated-native-unity-evidence",
+    "reviewedAt":  "2026-08-11T16:51:36.7036390+12:00",
+    "checks":  [
+                   "blank-project package import passed",
+                   "Unity 2022.3 EditMode tests passed 16/16",
+                   "runtime/editor assembly boundary validated",
+                   "route validation and intersection reservation tested",
+                   "player-aware spawn/despawn boundaries tested",
+                   "eight Unity-native evidence screenshots captured"
+               ],
+    "screenshots":  [
+                        {
+                            "path":  "docs/screenshot-groups/screenshot-group-01-route-graph-spawn-and-intersection-demo/01-desktop-overview.png",
+                            "sha256":  "665caf4baf62eeec93285dc72b5ae9433ae4b0954b3443bcb931d50fe29b00f8"
+                        },
+                        {
+                            "path":  "docs/screenshot-groups/screenshot-group-01-route-graph-spawn-and-intersection-demo/02-desktop-workflow.png",
+                            "sha256":  "216cadc19f400632d851d0bde348b73b5459ec57a15ea0f143231325c545760c"
+                        },
+                        {
+                            "path":  "docs/screenshot-groups/screenshot-group-01-route-graph-spawn-and-intersection-demo/03-desktop-review.png",
+                            "sha256":  "5433d4c86f0eb855be4e1e356163d4cbb1e53481dbb99786ff158afba74d582e"
+                        },
+                        {
+                            "path":  "docs/screenshot-groups/screenshot-group-01-route-graph-spawn-and-intersection-demo/04-mobile-workflow.png",
+                            "sha256":  "896d4f1763178ab07c0c66f8ded0c22e41fe46a303e0d98ddc874b4a1d2a5009"
+                        },
+                        {
+                            "path":  "docs/screenshot-groups/screenshot-group-02-diagnostics-performance-and-package-proof/01-desktop-assurance.png",
+                            "sha256":  "559efa5b4db295ba49b608a6ac54effb76d194a5707d0d39f1e836ea28842b2d"
+                        },
+                        {
+                            "path":  "docs/screenshot-groups/screenshot-group-02-diagnostics-performance-and-package-proof/02-desktop-reporting.png",
+                            "sha256":  "0578be8ea084e622d911ba7440b203eac148658d0504f7f355ce50f7b34b7a4c"
+                        },
+                        {
+                            "path":  "docs/screenshot-groups/screenshot-group-02-diagnostics-performance-and-package-proof/03-desktop-boundaries.png",
+                            "sha256":  "c57ae68197db364f9a14c343f34e8511ffeb0bf929cf1ea56fd2e6dd2d2e7395"
+                        },
+                        {
+                            "path":  "docs/screenshot-groups/screenshot-group-02-diagnostics-performance-and-package-proof/04-mobile-assurance.png",
+                            "sha256":  "ae8037bab5f76c5fead51bb97387665e6621d5de1127b983075ad467a9e83311"
+                        }
+                    ]
+}

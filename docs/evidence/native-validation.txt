@@ -1,0 +1,12 @@
+Traffic System Lite v1.0.0 native validation
+
+- Unity target: 2022.3 LTS
+- Blank-project embedded package import: passed
+- EditMode tests: 16/16 passed
+- Runtime assembly boundary: passed
+- Editor-only assembly boundary: passed
+- Route / intersection / lifecycle validation: passed
+- Game-specific dependency: none
+- Screenshot groups: 2
+- Unity-native screenshots: 8
+- GitHub Actions: static package-contract validation
