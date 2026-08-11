@@ -1,12 +1,14 @@
 {
   "name": "TrafficSystemLite.Tests",
+  "rootNamespace": "CodieShannon.TrafficSystemLite.Tests",
   "references": [
     "TrafficSystemLite.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
   ],
   "optionalUnityReferences": [
     "TestAssemblies"
   ],
-  "includePlatforms": [
-    "Editor"
-  ]
+  "autoReferenced": false
 }

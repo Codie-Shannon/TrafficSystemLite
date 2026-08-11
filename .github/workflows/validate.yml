@@ -11,19 +11,21 @@ permissions:
   contents: read
 
 jobs:
-  validate:
+  package-contract:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
+
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
-      - name: Unity package structure
-        run: python tools/verify_release.py
-      - name: Upload verification evidence
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: traffic-system-lite-validation
-          path: artifacts/validation
-          if-no-files-found: warn
+
+      - name: Validate package structure and public boundary
+        run: python tools/verify_package.py
+
+      - name: Explain Unity validation boundary
+        run: |
+          echo "Native Unity 2022.3 blank-project import and 16 EditMode tests run locally."
+          echo "CI validates the public package contract without requiring a Unity licence secret."
