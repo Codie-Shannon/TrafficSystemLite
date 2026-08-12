@@ -2,13 +2,12 @@
 
 ## Version
 
-`v0.1.0` - Generated two-SG implementation baseline
+`v1.0.0` - Native-validated public portfolio release
 
 ## Current objective
 
-Review the generated Unity 2022.3 LTS / C# source, run the native build on the intended
-Windows/toolchain environment, verify the two evidence groups, and decide
-whether the project should proceed to a public `v1.0.0`.
+Keep the Unity 2022.3 package, tests, documentation, and portfolio-facing
+editor/Game-view evidence aligned with the released behavior.
 
 ## Included
 
@@ -16,6 +15,7 @@ whether the project should proceed to a public `v1.0.0`.
 - deterministic fixtures and tests or smoke harness;
 - responsive evidence UI;
 - two screenshot groups;
+- four deliberate Unity Editor and Game-view portfolio captures;
 - architecture, reproduction, limitations, and evidence documentation;
 - CI and local verification templates.
 
@@ -24,7 +24,6 @@ whether the project should proceed to a public `v1.0.0`.
 - Not realistic traffic AI
 - No city-scale promise
 - No licensed game assets
-- Preview screenshots require real Unity capture before release
 
 ## Stop condition
 

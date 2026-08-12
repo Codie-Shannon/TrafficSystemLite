@@ -30,4 +30,4 @@
 - Not realistic traffic AI
 - No city-scale promise
 - No licensed game assets
-- Preview screenshots require real Unity capture before release
+- Refresh portfolio evidence whenever the route editor or runtime traffic presentation changes

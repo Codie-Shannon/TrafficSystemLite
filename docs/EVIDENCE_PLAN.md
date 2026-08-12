@@ -23,3 +23,9 @@
 Generated evidence captures are acceptable for repository planning and visual
 review. They must not be presented as native platform proof where
 `BUILD_STATUS.md` requires real application/editor recapture.
+
+## Portfolio evidence
+
+`docs/portfolio-evidence` contains four deliberate Unity 2022.3 captures: the
+configured route graph in the editor, two Game views, and the actual RouteNode
+custom inspector. These images are the approved portfolio-facing visual proof.
